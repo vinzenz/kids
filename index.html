@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kids Learning Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --sky: #d8f2ff;
+        --sun: #fff3b0;
+        --ink: #1f2a44;
+        --card-a: #fff;
+        --card-b: #f6ffed;
+        --math: #2f80ed;
+        --words: #27ae60;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Fredoka", sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at 8% 12%, var(--sun) 0 10%, transparent 11%),
+          linear-gradient(180deg, var(--sky), #fef9ef 45%, #ffffff 100%);
+      }
+
+      main {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 40px 20px 48px;
+      }
+
+      h1 {
+        margin: 0;
+        text-align: center;
+        font-size: clamp(2rem, 6vw, 3.25rem);
+      }
+
+      .subtitle {
+        margin: 12px auto 0;
+        max-width: 620px;
+        text-align: center;
+        font-size: clamp(1rem, 2.6vw, 1.25rem);
+        color: #364166;
+      }
+
+      .cards {
+        margin-top: 32px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 20px;
+      }
+
+      .card {
+        display: block;
+        text-decoration: none;
+        color: inherit;
+        border-radius: 22px;
+        border: 3px solid transparent;
+        background: linear-gradient(140deg, var(--card-a), var(--card-b));
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+        padding: 22px;
+        transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+      }
+
+      .card:hover,
+      .card:focus-visible {
+        transform: translateY(-4px);
+        box-shadow: 0 14px 24px rgba(0, 0, 0, 0.13);
+      }
+
+      .card.math:hover,
+      .card.math:focus-visible {
+        border-color: var(--math);
+      }
+
+      .card.words:hover,
+      .card.words:focus-visible {
+        border-color: var(--words);
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 66px;
+        height: 66px;
+        border-radius: 16px;
+        background: #ffffff;
+      }
+
+      .card img {
+        width: 38px;
+        height: 38px;
+      }
+
+      .card h2 {
+        margin: 14px 0 8px;
+        font-size: 1.4rem;
+      }
+
+      .card p {
+        margin: 0;
+        color: #43507a;
+      }
+
+      .go {
+        margin-top: 16px;
+        display: inline-block;
+        font-weight: 700;
+      }
+
+      .math .go {
+        color: var(--math);
+      }
+
+      .words .go {
+        color: var(--words);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Kids Learning Hub</h1>
+      <p class="subtitle">
+        Pick an activity and start learning.
+      </p>
+
+      <section class="cards" aria-label="Learning activities">
+        <a class="card math" href="./basicmath/">
+          <span class="badge">
+            <img src="./basicmath/vite.svg" alt="Basic Math icon" />
+          </span>
+          <h2>Basic Math</h2>
+          <p>Practice numbers, counting, and simple arithmetic.</p>
+          <span class="go">Start Math</span>
+        </a>
+
+        <a class="card words" href="./wordtypes/">
+          <span class="badge">
+            <img src="./wordtypes/vite.svg" alt="Word Types icon" />
+          </span>
+          <h2>Word Types</h2>
+          <p>Learn nouns, verbs, and adjectives with fun examples.</p>
+          <span class="go">Start Words</span>
+        </a>
+      </section>
+    </main>
+  </body>
+</html>
